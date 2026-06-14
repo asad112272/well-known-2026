@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Homepage -->
+  <url><loc>https://pdfofficial.com/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
+
+  <!-- Blog -->
+  <url><loc>https://pdfofficial.com/blog.php</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pdfofficial.com/blog/how-to-compress-pdf</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pdfofficial.com/blog/top-pdf-tools-2024</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+
+  <!-- Info Pages -->
+  <url><loc>https://pdfofficial.com/privacy</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://pdfofficial.com/terms</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://pdfofficial.com/dmca</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://pdfofficial.com/contact</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+
+  <!-- Convert TO PDF -->
+  <url><loc>https://pdfofficial.com/tools/word-to-pdf</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://pdfofficial.com/tools/word-advanced-to-pdf</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pdfofficial.com/tools/excel-to-pdf</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://pdfofficial.com/tools/excel-advanced-to-pdf</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pdfofficial.com/tools/jpg-to-pdf</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://pdfofficial.com/tools/png-to-pdf</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pdfofficial.com/tools/image-to-pdf</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pdfofficial.com/tools/html-to-pdf</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pptx-to-pdf</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pdfofficial.com/tools/csv-to-pdf</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pdfofficial.com/tools/epub-to-pdf</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pdfofficial.com/tools/txt-to-pdf</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pdfofficial.com/tools/rtf-to-pdf</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pdfofficial.com/tools/cbr-to-pdf</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pdfofficial.com/tools/cbz-to-pdf</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pdfofficial.com/tools/fb2-to-pdf</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pdfofficial.com/tools/zip-to-pdf</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pdfofficial.com/tools/wps-to-pdf</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pdfofficial.com/tools/wpd-to-pdf</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pdfofficial.com/tools/ods-to-pdf</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pdfofficial.com/tools/xps-to-pdf</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pdfofficial.com/tools/email-to-pdf</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pdfofficial.com/tools/base64-to-pdf</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+
+  <!-- Convert FROM PDF -->
+  <url><loc>https://pdfofficial.com/tools/pdf-to-word</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-to-docx</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-to-excel</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-to-csv</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-to-jpg</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-to-png</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-to-image</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-to-html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-to-text</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-to-txt</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-to-epub</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-to-pptx</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-to-rtf</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-to-ods</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-to-cbr</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-to-cbz</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-to-fb2</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-to-zip</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-to-wps</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-to-wpd</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-to-base64</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-to-pdfa-converter</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-to-llamaIndex-json-converter</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+
+  <!-- Edit & Organize -->
+  <url><loc>https://pdfofficial.com/tools/merge-pdfs</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://pdfofficial.com/tools/split-pdf</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://pdfofficial.com/tools/rotate-pdf</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pdfofficial.com/tools/crop-pdf</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pdfofficial.com/tools/extract-pdf-pages</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pdfofficial.com/tools/extract-pdf-images</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pdfofficial.com/tools/reverse-pdf</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pdfofficial.com/tools/add-blank-page</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pdfofficial.com/tools/remove-pdf-images</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pdfofficial.com/tools/remove-pdf-pages</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pdfofficial.com/tools/add-image-to-pdf</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pdfofficial.com/tools/add-page-number</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pdfofficial.com/tools/add-watermark</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pdfofficial.com/tools/add-stamp-to-pdf-page</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pdfofficial.com/tools/add-header-and-footer-to-pdf</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pdfofficial.com/tools/edit-pdf</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://pdfofficial.com/tools/online-pdf-editor</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://pdfofficial.com/tools/one-page-pdf</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://pdfofficial.com/tools/nup-pdf</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://pdfofficial.com/tools/duplicate-page-adder</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://pdfofficial.com/tools/translate-pdf</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-builder</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-workflow</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <!-- Optimize & Style -->
+  <url><loc>https://pdfofficial.com/tools/compress-pdf</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://pdfofficial.com/tools/resize-pdf</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pdfofficial.com/tools/resize-and-rescale-pdf-online</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pdfofficial.com/tools/grayscale-pdf</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pdfofficial.com/tools/change-pdf-dpi</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-rasterizer</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://pdfofficial.com/tools/enhance-pdf-online-free</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pdfofficial.com/tools/flip-pdf-online</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-margin-adjuster</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-style-editor</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pdfofficial.com/tools/change-pdf-text-color</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://pdfofficial.com/tools/blank-page-remover</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+
+  <!-- Security -->
+  <url><loc>https://pdfofficial.com/tools/protect-pdf</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pdfofficial.com/tools/unlock-pdf</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://pdfofficial.com/tools/sign-pdf</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pdfofficial.com/tools/digital-sign-pdf</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pdfofficial.com/tools/redact-pdf</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pdfofficial.com/tools/validate-signature-pdf</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pdfofficial.com/tools/remove-restrictions</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pdfofficial.com/tools/timestamp-pdf</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pdfofficial.com/tools/repair-pdf</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <!-- Metadata & Advanced -->
+  <url><loc>https://pdfofficial.com/tools/add-meta-data-to-pdf</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pdfofficial.com/tools/remove-pdf-metadata</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-sanitizer</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-attachment-manager</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-attachment-extractor</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://pdfofficial.com/tools/pdf-attachment-embedder</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://pdfofficial.com/tools/add-overlay-to-pdf-online</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://pdfofficial.com/tools/add-page-labels-to-pdf</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://pdfofficial.com/tools/prepare-pdf-for-ai</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pdfofficial.com/tools/generate-electronic-pdf-invoice</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+
+  <!-- Other Tools -->
+  <url><loc>https://pdfofficial.com/tools/excel-to-jpg-converter</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pdfofficial.com/tools/excel-to-png-converter</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://pdfofficial.com/tools/jpg-to-word</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+</urlset>

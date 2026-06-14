@@ -1,0 +1,2 @@
+[04-May-2026 08:05:05 UTC] Blog post save error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'author_bio' in 'field list'
+[04-May-2026 08:06:17 UTC] Blog post save error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'author_bio' in 'field list'

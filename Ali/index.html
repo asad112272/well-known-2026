@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AR HVAC Repair | AC Repair Services in Riyadh</title>
+  <meta name="description" content="AR HVAC Repair provides AC repair, maintenance, cleaning and emergency HVAC service in Riyadh, Saudi Arabia. Call Ali: 0598605888." />
+  <style>
+    :root{
+      --blue:#063b7a;
+      --blue2:#0b67c2;
+      --cyan:#21a7e8;
+      --dark:#061a35;
+      --text:#102033;
+      --muted:#617083;
+      --light:#f5f8fc;
+      --white:#fff;
+      --green:#16a34a;
+      --orange:#ff8b2b;
+      --shadow:0 22px 70px rgba(6,26,53,.14);
+      --radius:28px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,"Tahoma",sans-serif;background:var(--light);color:var(--text)}
+    body[dir="rtl"]{font-family:Tahoma,Arial,sans-serif}
+    a{text-decoration:none}
+    .wrap{width:min(1180px,92%);margin:auto}
+    .topbar{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-bottom:1px solid rgba(6,59,122,.08)}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:18px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand-text strong{display:block;color:var(--blue);font-size:23px;letter-spacing:.5px}
+    .brand-text span{display:block;color:var(--muted);font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+    .logo{width:62px;height:62px;flex:0 0 auto}
+    .navlinks{display:flex;gap:22px;align-items:center}
+    .navlinks a{color:var(--dark);font-weight:800;font-size:14px}
+    .language{border:0;background:var(--blue);color:white;padding:11px 18px;border-radius:999px;font-weight:900;cursor:pointer}
+    .hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#fff 0%,#edf7ff 58%,#e9fff5 100%)}
+    .hero:before{content:"";position:absolute;inset:auto -120px -190px auto;width:460px;height:460px;border-radius:50%;background:rgba(33,167,232,.2);filter:blur(5px)}
+    .hero-grid{position:relative;display:grid;grid-template-columns:1.04fr .96fr;gap:50px;align-items:center;padding:72px 0}
+    .eyebrow{display:inline-flex;gap:8px;align-items:center;background:#e7f5ff;color:var(--blue2);padding:10px 16px;border-radius:999px;font-weight:900;margin-bottom:18px}
+    h1{font-size:clamp(40px,6vw,78px);line-height:.98;margin:0;color:var(--dark);letter-spacing:-2px}
+    .headline-blue{color:var(--blue2)}
+    .lead{font-size:19px;line-height:1.75;color:#415066;max-width:640px;margin:22px 0 0}
+    .cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 24px;border-radius:999px;font-weight:950;color:#fff;box-shadow:0 14px 30px rgba(6,59,122,.18)}
+    .btn-blue{background:var(--blue2)}
+    .btn-green{background:var(--green)}
+    .hero-card{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:22px;position:relative}
+    .service-icons{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:34px;max-width:640px}
+    .mini{background:#fff;border-radius:20px;padding:16px;text-align:center;box-shadow:0 10px 25px rgba(6,26,53,.07)}
+    .mini svg{height:32px;width:32px;color:var(--blue2)}
+    .mini p{margin:8px 0 0;font-size:13px;font-weight:900}
+    .tech-scene{width:100%;height:auto;display:block;border-radius:22px;background:#f4fbff}
+    section{padding:70px 0}
+    .section-title{text-align:center;margin-bottom:38px}
+    .section-title h2{font-size:clamp(30px,4vw,46px);margin:0;color:var(--dark)}
+    .section-title p{color:var(--muted);font-size:17px;margin:12px auto 0;max-width:690px;line-height:1.7}
+    .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+    .card{background:#fff;border-radius:24px;padding:26px;box-shadow:0 12px 30px rgba(6,26,53,.07);border:1px solid rgba(6,59,122,.06)}
+    .card-icon{width:58px;height:58px;border-radius:18px;background:#e7f5ff;display:grid;place-items:center;margin-bottom:18px}
+    .card-icon svg{width:31px;height:31px;color:var(--blue2)}
+    .card h3{margin:0 0 10px;font-size:21px;color:var(--blue)}
+    .card p{margin:0;color:var(--muted);line-height:1.65}
+    .work{background:#061a35;color:#fff;overflow:hidden}
+    .work .section-title h2,.work .section-title p{color:#fff}
+    .gallery-track{display:flex;gap:22px;width:max-content;animation:scroll 28s linear infinite}
+    .gallery-wrap{overflow:hidden;padding:12px 0}
+    .gallery-wrap:hover .gallery-track{animation-play-state:paused}
+    @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+    body[dir="rtl"] .gallery-track{animation-name:scrollrtl}
+    @keyframes scrollrtl{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+    .work-card{width:285px;flex:0 0 auto;background:#fff;border-radius:24px;overflow:hidden;color:var(--text);box-shadow:0 20px 45px rgba(0,0,0,.25)}
+    .work-art{height:190px;background:linear-gradient(145deg,#dff4ff,#fff);display:grid;place-items:center}
+    .work-card h3{margin:18px 18px 6px;color:var(--blue)}
+    .work-card p{margin:0 18px 20px;color:var(--muted);line-height:1.5}
+    .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
+    .why-box{background:linear-gradient(135deg,var(--blue),#031d42);color:#fff;border-radius:var(--radius);padding:36px;box-shadow:var(--shadow)}
+    .why-box h2{font-size:36px;margin:0 0 22px}
+    .checks{display:grid;gap:15px}
+    .check{display:flex;align-items:center;gap:12px;font-weight:850}
+    .check span{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#23c483;color:#fff;flex:0 0 auto}
+    .contact-box{background:#fff;border-radius:var(--radius);padding:36px;box-shadow:var(--shadow)}
+    .contact-box h2{font-size:34px;margin:0 0 18px;color:var(--dark)}
+    .contact-item{display:flex;gap:14px;margin:15px 0;color:#415066;line-height:1.55}
+    .contact-item strong{color:var(--dark)}
+    .footer{background:var(--dark);color:#dce9ff;padding:34px 0;text-align:center;font-weight:800}
+    .float{position:fixed;right:18px;bottom:18px;display:flex;flex-direction:column;gap:10px;z-index:80}
+    body[dir="rtl"] .float{right:auto;left:18px}
+    .float a{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;color:white;box-shadow:0 14px 35px rgba(0,0,0,.25)}
+    .float .phone{background:var(--blue2)} .float .whats{background:var(--green)}
+    @media(max-width:940px){
+      .hero-grid,.why-grid{grid-template-columns:1fr}
+      .cards{grid-template-columns:repeat(2,1fr)}
+      .navlinks{display:none}
+    }
+    @media(max-width:560px){
+      .cards,.service-icons{grid-template-columns:1fr}
+      h1{letter-spacing:-1px}
+      section{padding:50px 0}
+      .hero-grid{padding:48px 0}
+    }
+  </style>
+</head>
+<body dir="ltr">
+<header class="topbar">
+  <div class="wrap nav">
+    <a href="#" class="brand" aria-label="AR HVAC Repair">
+      <svg class="logo" viewBox="0 0 100 100" aria-hidden="true">
+        <defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#0b67c2"/><stop offset="1" stop-color="#21a7e8"/></linearGradient></defs>
+        <circle cx="50" cy="50" r="46" fill="url(#g)"/>
+        <path d="M50 16v68M23 34l54 32M77 34 23 66M34 23l32 54M66 23 34 77" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+        <path d="M61 12c10 6 17 17 17 30-11-6-20-7-31-2 2-12 6-21 14-28z" fill="#ff8b2b"/>
+        <path d="M18 72c22-11 41-10 63 0-18 17-45 19-63 0z" fill="#fff" opacity=".95"/>
+      </svg>
+      <span class="brand-text"><strong>AR HVAC Repair</strong><span data-en="Cooling Solutions" data-ar="حلول التبريد">Cooling Solutions</span></span>
+    </a>
+    <nav class="navlinks">
+      <a href="#services" data-en="Services" data-ar="الخدمات">Services</a>
+      <a href="#work" data-en="Our Work" data-ar="أعمالنا">Our Work</a>
+      <a href="#contact" data-en="Contact" data-ar="تواصل معنا">Contact</a>
+    </nav>
+    <button class="language" onclick="toggleLanguage()" id="langBtn">العربية</button>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow" data-en="AC Repair • Riyadh, Saudi Arabia" data-ar="إصلاح مكيفات • الرياض، السعودية">AC Repair • Riyadh, Saudi Arabia</div>
+      <h1><span data-en="Fast AC Repair" data-ar="صيانة مكيفات سريعة">Fast AC Repair</span><br><span class="headline-blue" data-en="Services in Riyadh" data-ar="في الرياض">Services in Riyadh</span></h1>
+      <p class="lead" data-en="Professional AC repair, maintenance, cleaning and emergency service for homes and businesses across Riyadh. Contact Ali today for quick support." data-ar="خدمات احترافية لإصلاح وصيانة وتنظيف المكيفات وخدمة طارئة للمنازل والمنشآت في الرياض. تواصل مع علي اليوم للحصول على دعم سريع.">Professional AC repair, maintenance, cleaning and emergency service for homes and businesses across Riyadh. Contact Ali today for quick support.</p>
+      <div class="cta-row">
+        <a class="btn btn-blue" href="tel:0598605888">☎ <span data-en="Call Now: 0598605888" data-ar="اتصل الآن: 0598605888">Call Now: 0598605888</span></a>
+        <a class="btn btn-green" href="https://wa.me/966598605888" target="_blank">☘ <span data-en="WhatsApp" data-ar="واتساب">WhatsApp</span></a>
+      </div>
+      <div class="service-icons">
+        <div class="mini">🔧<p data-en="Expert Repair" data-ar="إصلاح احترافي">Expert Repair</p></div>
+        <div class="mini">⏱<p data-en="Quick Response" data-ar="استجابة سريعة">Quick Response</p></div>
+        <div class="mini">🛡<p data-en="Quality Service" data-ar="خدمة عالية الجودة">Quality Service</p></div>
+        <div class="mini">❄<p data-en="Cooling Comfort" data-ar="راحة وتبريد">Cooling Comfort</p></div>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <svg class="tech-scene" viewBox="0 0 760 570" role="img" aria-label="Technician repairing air conditioner">
+        <rect width="760" height="570" rx="32" fill="#f7fbff"/>
+        <circle cx="620" cy="90" r="125" fill="#dff4ff"/>
+        <circle cx="150" cy="455" r="135" fill="#e6fff4"/>
+        <rect x="330" y="55" width="330" height="120" rx="22" fill="#ffffff" stroke="#d3e2ef" stroke-width="5"/>
+        <rect x="365" y="94" width="240" height="24" rx="12" fill="#d9e5ef"/>
+        <path d="M385 136h200" stroke="#0b67c2" stroke-width="10" stroke-linecap="round"/>
+        <path d="M385 160c45 25 110 25 175 0" stroke="#90cdf4" stroke-width="12" stroke-linecap="round"/>
+        <circle cx="285" cy="190" r="58" fill="#f2bf85"/>
+        <path d="M224 186c12-55 75-77 119-39-23-3-41 1-56 15 30-4 54 4 72 24-54-6-98 3-135 0z" fill="#062b61"/>
+        <rect x="208" y="250" width="165" height="205" rx="44" fill="#063b7a"/>
+        <path d="M238 276h104v40H238z" fill="#0b67c2"/>
+        <path d="M350 270c50-45 95-82 132-118" stroke="#f2bf85" stroke-width="34" stroke-linecap="round"/>
+        <path d="M474 142l28-31" stroke="#333" stroke-width="12" stroke-linecap="round"/>
+        <circle cx="509" cy="103" r="20" fill="#333"/>
+        <path d="M223 287c-42 22-76 62-93 116" stroke="#f2bf85" stroke-width="34" stroke-linecap="round"/>
+        <path d="M124 405l-42 48" stroke="#333" stroke-width="14" stroke-linecap="round"/>
+        <path d="M91 443l48 44" stroke="#333" stroke-width="14" stroke-linecap="round"/>
+        <rect x="190" y="442" width="68" height="90" rx="24" fill="#111827"/>
+        <rect x="312" y="442" width="68" height="90" rx="24" fill="#111827"/>
+        <text x="260" y="365" font-size="34" font-weight="900" fill="#fff">AR</text>
+        <text x="236" y="402" font-size="22" font-weight="900" fill="#fff">HVAC</text>
+        <text x="225" y="430" font-size="16" font-weight="900" fill="#9ee8ff">REPAIR</text>
+        <g transform="translate(545 345)">
+          <circle cx="0" cy="0" r="65" fill="#ffffff" stroke="#d9e5ef" stroke-width="8"/>
+          <circle cx="0" cy="0" r="36" fill="none" stroke="#0b67c2" stroke-width="10"/>
+          <path d="M0-58v28M0 30v28M-58 0h28M30 0h28" stroke="#0b67c2" stroke-width="10" stroke-linecap="round"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="section-title">
+      <h2 data-en="Our Services" data-ar="خدماتنا">Our Services</h2>
+      <p data-en="Cooling problems solved with professional care, clean work, and fast communication." data-ar="حلول لمشاكل التبريد باحترافية ونظافة وسرعة في التواصل.">Cooling problems solved with professional care, clean work, and fast communication.</p>
+    </div>
+    <div class="cards">
+      <div class="card"><div class="card-icon">🔧</div><h3 data-en="AC Repair" data-ar="إصلاح المكيفات">AC Repair</h3><p data-en="Diagnosis and repair for cooling issues, weak airflow, water leakage and strange noises." data-ar="فحص وإصلاح مشاكل التبريد وضعف الهواء وتسرب المياه والأصوات غير الطبيعية.">Diagnosis and repair for cooling issues, weak airflow, water leakage and strange noises.</p></div>
+      <div class="card"><div class="card-icon">🧰</div><h3 data-en="Maintenance" data-ar="الصيانة">Maintenance</h3><p data-en="Preventive service to improve AC performance and reduce breakdowns." data-ar="صيانة وقائية لتحسين أداء المكيف وتقليل الأعطال.">Preventive service to improve AC performance and reduce breakdowns.</p></div>
+      <div class="card"><div class="card-icon">💨</div><h3 data-en="AC Cleaning" data-ar="تنظيف المكيفات">AC Cleaning</h3><p data-en="Filter, coil and indoor unit cleaning for better air flow and comfort." data-ar="تنظيف الفلاتر والملفات والوحدة الداخلية لتحسين تدفق الهواء والراحة.">Filter, coil and indoor unit cleaning for better air flow and comfort.</p></div>
+      <div class="card"><div class="card-icon">🚨</div><h3 data-en="Emergency Help" data-ar="خدمة طارئة">Emergency Help</h3><p data-en="Fast support when your AC stops working and you need cooling restored." data-ar="دعم سريع عند تعطل المكيف والحاجة لإعادة التبريد.">Fast support when your AC stops working and you need cooling restored.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <div class="section-title">
+      <h2 data-en="Showcase of Our Work" data-ar="نماذج من أعمالنا">Showcase of Our Work</h2>
+      <p data-en="A scrolling gallery showing the kind of AC repair, cleaning and maintenance work we provide." data-ar="معرض متحرك يوضح نوع أعمال إصلاح وتنظيف وصيانة المكيفات التي نقدمها.">A scrolling gallery showing the kind of AC repair, cleaning and maintenance work we provide.</p>
+    </div>
+  </div>
+  <div class="gallery-wrap">
+    <div class="gallery-track">
+      <!-- repeated twice for infinite scrolling -->
+      <div class="work-card"><div class="work-art">
+        <svg width="210" viewBox="0 0 300 190"><rect x="35" y="30" width="230" height="80" rx="16" fill="#fff" stroke="#cad8e6" stroke-width="5"/><rect x="70" y="62" width="160" height="15" rx="8" fill="#c9d7e5"/><path d="M85 96h130" stroke="#21a7e8" stroke-width="8" stroke-linecap="round"/><circle cx="78" cy="145" r="28" fill="#063b7a"/><path d="M65 145h26M78 132v26" stroke="#fff" stroke-width="8"/></svg>
+      </div><h3 data-en="Indoor AC Repair" data-ar="إصلاح الوحدة الداخلية">Indoor AC Repair</h3><p data-en="Checking indoor cooling and airflow." data-ar="فحص التبريد وتدفق الهواء الداخلي.">Checking indoor cooling and airflow.</p></div>
+      <div class="work-card"><div class="work-art"><svg width="210" viewBox="0 0 300 190"><rect x="70" y="35" width="160" height="120" rx="18" fill="#fff" stroke="#cad8e6" stroke-width="5"/><circle cx="150" cy="95" r="45" fill="none" stroke="#063b7a" stroke-width="14"/><path d="M150 52v86M107 95h86" stroke="#21a7e8" stroke-width="8"/><rect x="93" y="145" width="114" height="12" rx="6" fill="#c9d7e5"/></svg></div><h3 data-en="Outdoor Unit Service" data-ar="صيانة الوحدة الخارجية">Outdoor Unit Service</h3><p data-en="Maintenance for outdoor AC units." data-ar="صيانة للوحدات الخارجية.">Maintenance for outdoor AC units.</p></div>
+      <div class="work-card"><div class="work-art"><svg width="210" viewBox="0 0 300 190"><circle cx="105" cy="95" r="45" fill="#fff" stroke="#063b7a" stroke-width="8"/><circle cx="195" cy="95" r="45" fill="#fff" stroke="#ff8b2b" stroke-width="8"/><path d="M105 95l20-22M195 95l18 24" stroke="#111" stroke-width="6" stroke-linecap="round"/><path d="M105 140h90" stroke="#21a7e8" stroke-width="10" stroke-linecap="round"/></svg></div><h3 data-en="Gas Pressure Check" data-ar="فحص ضغط الغاز">Gas Pressure Check</h3><p data-en="Testing pressure for correct cooling." data-ar="فحص الضغط لتحسين التبريد.">Testing pressure for correct cooling.</p></div>
+      <div class="work-card"><div class="work-art"><svg width="210" viewBox="0 0 300 190"><rect x="45" y="50" width="210" height="95" rx="18" fill="#fff" stroke="#cad8e6" stroke-width="5"/><path d="M75 78h150M75 102h150M75 126h150" stroke="#c9d7e5" stroke-width="9" stroke-linecap="round"/><path d="M225 48l28-28" stroke="#063b7a" stroke-width="12" stroke-linecap="round"/><path d="M246 30l24 24" stroke="#063b7a" stroke-width="12" stroke-linecap="round"/></svg></div><h3 data-en="Deep Cleaning" data-ar="تنظيف عميق">Deep Cleaning</h3><p data-en="Cleaning filters, vents and coils." data-ar="تنظيف الفلاتر والفتحات والملفات.">Cleaning filters, vents and coils.</p></div>
+      <div class="work-card"><div class="work-art"><svg width="210" viewBox="0 0 300 190"><rect x="65" y="55" width="170" height="80" rx="18" fill="#fff" stroke="#cad8e6" stroke-width="5"/><path d="M90 93h120" stroke="#21a7e8" stroke-width="10" stroke-linecap="round"/><path d="M97 143c28-20 76-20 106 0" stroke="#063b7a" stroke-width="12" stroke-linecap="round"/><text x="104" y="42" font-size="24" font-weight="900" fill="#063b7a">24/7</text></svg></div><h3 data-en="Emergency Visit" data-ar="زيارة طارئة">Emergency Visit</h3><p data-en="Quick AC breakdown response." data-ar="استجابة سريعة لأعطال المكيف.">Quick AC breakdown response.</p></div>
+      <div class="work-card"><div class="work-art"><svg width="210" viewBox="0 0 300 190"><rect x="45" y="115" width="210" height="30" rx="15" fill="#063b7a"/><rect x="80" y="45" width="140" height="80" rx="15" fill="#fff" stroke="#cad8e6" stroke-width="5"/><path d="M105 80h90M105 102h90" stroke="#21a7e8" stroke-width="8" stroke-linecap="round"/><path d="M65 115v-35M235 115v-35" stroke="#ff8b2b" stroke-width="10" stroke-linecap="round"/></svg></div><h3 data-en="Installation Support" data-ar="دعم التركيب">Installation Support</h3><p data-en="Support for AC placement and setup." data-ar="دعم في تركيب وتجهيز المكيف.">Support for AC placement and setup.</p></div>
+      <div class="work-card"><div class="work-art"><svg width="210" viewBox="0 0 300 190"><rect x="35" y="30" width="230" height="80" rx="16" fill="#fff" stroke="#cad8e6" stroke-width="5"/><rect x="70" y="62" width="160" height="15" rx="8" fill="#c9d7e5"/><path d="M85 96h130" stroke="#21a7e8" stroke-width="8" stroke-linecap="round"/><circle cx="78" cy="145" r="28" fill="#063b7a"/><path d="M65 145h26M78 132v26" stroke="#fff" stroke-width="8"/></svg></div><h3 data-en="Indoor AC Repair" data-ar="إصلاح الوحدة الداخلية">Indoor AC Repair</h3><p data-en="Checking indoor cooling and airflow." data-ar="فحص التبريد وتدفق الهواء الداخلي.">Checking indoor cooling and airflow.</p></div>
+      <div class="work-card"><div class="work-art"><svg width="210" viewBox="0 0 300 190"><rect x="70" y="35" width="160" height="120" rx="18" fill="#fff" stroke="#cad8e6" stroke-width="5"/><circle cx="150" cy="95" r="45" fill="none" stroke="#063b7a" stroke-width="14"/><path d="M150 52v86M107 95h86" stroke="#21a7e8" stroke-width="8"/><rect x="93" y="145" width="114" height="12" rx="6" fill="#c9d7e5"/></svg></div><h3 data-en="Outdoor Unit Service" data-ar="صيانة الوحدة الخارجية">Outdoor Unit Service</h3><p data-en="Maintenance for outdoor AC units." data-ar="صيانة للوحدات الخارجية.">Maintenance for outdoor AC units.</p></div>
+      <div class="work-card"><div class="work-art"><svg width="210" viewBox="0 0 300 190"><circle cx="105" cy="95" r="45" fill="#fff" stroke="#063b7a" stroke-width="8"/><circle cx="195" cy="95" r="45" fill="#fff" stroke="#ff8b2b" stroke-width="8"/><path d="M105 95l20-22M195 95l18 24" stroke="#111" stroke-width="6" stroke-linecap="round"/><path d="M105 140h90" stroke="#21a7e8" stroke-width="10" stroke-linecap="round"/></svg></div><h3 data-en="Gas Pressure Check" data-ar="فحص ضغط الغاز">Gas Pressure Check</h3><p data-en="Testing pressure for correct cooling." data-ar="فحص الضغط لتحسين التبريد.">Testing pressure for correct cooling.</p></div>
+      <div class="work-card"><div class="work-art"><svg width="210" viewBox="0 0 300 190"><rect x="45" y="50" width="210" height="95" rx="18" fill="#fff" stroke="#cad8e6" stroke-width="5"/><path d="M75 78h150M75 102h150M75 126h150" stroke="#c9d7e5" stroke-width="9" stroke-linecap="round"/><path d="M225 48l28-28" stroke="#063b7a" stroke-width="12" stroke-linecap="round"/><path d="M246 30l24 24" stroke="#063b7a" stroke-width="12" stroke-linecap="round"/></svg></div><h3 data-en="Deep Cleaning" data-ar="تنظيف عميق">Deep Cleaning</h3><p data-en="Cleaning filters, vents and coils." data-ar="تنظيف الفلاتر والفتحات والملفات.">Cleaning filters, vents and coils.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap why-grid">
+    <div class="why-box">
+      <h2 data-en="Why Choose Us?" data-ar="لماذا تختارنا؟">Why Choose Us?</h2>
+      <div class="checks">
+        <div class="check"><span>✓</span><b data-en="Local Riyadh AC service" data-ar="خدمة محلية في الرياض">Local Riyadh AC service</b></div>
+        <div class="check"><span>✓</span><b data-en="Fast response and clear communication" data-ar="استجابة سريعة وتواصل واضح">Fast response and clear communication</b></div>
+        <div class="check"><span>✓</span><b data-en="Repair, maintenance and cleaning" data-ar="إصلاح وصيانة وتنظيف">Repair, maintenance and cleaning</b></div>
+        <div class="check"><span>✓</span><b data-en="Homes and small businesses" data-ar="للمنازل والمنشآت الصغيرة">Homes and small businesses</b></div>
+      </div>
+    </div>
+
+    <div class="contact-box" id="contact">
+      <h2 data-en="Contact Us" data-ar="تواصل معنا">Contact Us</h2>
+      <div class="contact-item">👤 <div><strong data-en="Name:" data-ar="الاسم:">Name:</strong> Ali</div></div>
+      <div class="contact-item">📞 <div><strong data-en="Mobile:" data-ar="الجوال:">Mobile:</strong> <a href="tel:0598605888">0598605888</a></div></div>
+      <div class="contact-item">🏢 <div><strong data-en="Company:" data-ar="الشركة:">Company:</strong> AR HVAC Repair</div></div>
+      <div class="contact-item">📍 <div><strong data-en="Address:" data-ar="العنوان:">Address:</strong><br>RFQA3268، 3268 الأمير سعود الكبير بن عبدالعزيز آل سعو، 7861، حي القدس، Riyadh 13214, Saudi Arabia</div></div>
+      <div class="cta-row">
+        <a class="btn btn-blue" href="tel:0598605888" data-en="Call Ali" data-ar="اتصل بعلي">Call Ali</a>
+        <a class="btn btn-green" href="https://wa.me/966598605888" target="_blank" data-en="Message on WhatsApp" data-ar="راسلنا على واتساب">Message on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<div class="float">
+  <a class="phone" href="tel:0598605888" aria-label="Call">☎</a>
+  <a class="whats" href="https://wa.me/966598605888" target="_blank" aria-label="WhatsApp">☘</a>
+</div>
+
+<footer class="footer">
+  <div class="wrap" data-en="© AR HVAC Repair — Professional AC Repair Services in Riyadh" data-ar="© AR HVAC Repair — خدمات احترافية لصيانة المكيفات في الرياض">© AR HVAC Repair — Professional AC Repair Services in Riyadh</div>
+</footer>
+
+<script>
+let currentLang = "en";
+function toggleLanguage(){
+  currentLang = currentLang === "en" ? "ar" : "en";
+  document.documentElement.lang = currentLang;
+  document.body.dir = currentLang === "ar" ? "rtl" : "ltr";
+  document.getElementById("langBtn").textContent = currentLang === "en" ? "العربية" : "English";
+  document.querySelectorAll("[data-en]").forEach(el=>{
+    el.textContent = el.getAttribute("data-" + currentLang);
+  });
+}
+</script>
+</body>
+</html>

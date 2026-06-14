@@ -1,0 +1,31 @@
+RewriteEngine On
+
+# Force HTTPS + non-www
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} ^www\.pdfofficial\.com$ [NC]
+RewriteRule ^(.*)$ https://pdfofficial.com/$1 [R=301,L]
+
+# Redirect .php ke non-.php
+RewriteCond %{THE_REQUEST} \s/+(.+?)\.php[\s?] [NC]
+RewriteRule ^ %1 [R=301,L]
+
+# Tools
+RewriteRule ^tools/(.*)$ public/tools/$1 [L,NC]
+
+# Blog
+RewriteRule ^blog/([a-zA-Z0-9-]+)/?$ blog/post.php?slug=$1 [L,NC,QSA]
+
+# Static Pages
+RewriteRule ^terms/?$ terms.php [L,NC]
+
+
+# Remove .php
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^([^/.]+)/?$ $1.php [L]
+# php -- BEGIN cPanel-generated handler, do not edit
+# Set the “ea-php83” package as the default “PHP” programming language.
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php83 .php .php8 .phtml
+</IfModule>
+# php -- END cPanel-generated handler, do not edit

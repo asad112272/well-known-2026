@@ -1,0 +1,10 @@
+RewriteEngine On
+RewriteBase /public/tools/
+
+# Remove .php extension
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^(.*)$ $1.php [L]
+
+# Default handler
+DirectoryIndex index.php

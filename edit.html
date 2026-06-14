@@ -1,0 +1,147 @@
+
+
+       
+    <script type="module" crossorigin src="/helpers/edit-pdf-4gi4-hUM.js"></script>
+    <link rel="modulepreload" crossorigin href="/helpers/chunk-BfBIA3LW.js">
+    <link rel="modulepreload" crossorigin href="/helpers/style-BPDwOBPD.js">
+    <link rel="modulepreload" crossorigin href="/helpers/preload-helper-CqFqBgT5.js">
+    <link rel="modulepreload" crossorigin href="/helpers/purify.es-BcKCGqCv.js">
+    <link rel="modulepreload" crossorigin href="/helpers/dist-CDM1Jl88.js">
+    <link rel="modulepreload" crossorigin href="/helpers/dist-26LPzFBf.js">
+    <link rel="modulepreload" crossorigin href="/helpers/__vite-browser-external-DaEGry9y.js">
+    <link rel="modulepreload" crossorigin href="/helpers/main-Ca07xrGz.js">
+    <link rel="modulepreload" crossorigin href="/helpers/mobileMenu-BU92ZdYD.js">
+    <link rel="modulepreload" crossorigin href="/helpers/deduplicate-filename-CwVlUq50.js">
+    <link rel="modulepreload" crossorigin href="/helpers/simple-mode-footer-SrGCPeHt.js">
+    <link rel="modulepreload" crossorigin href="/helpers/lucide-init-D3bIaZs9.js">
+    <link rel="modulepreload" crossorigin href="/helpers/wasm-provider-r31YVz_6.js">
+    <link rel="modulepreload" crossorigin href="/helpers/cpdf-helper-hc8B-uJi.js">
+    <link rel="modulepreload" crossorigin href="/helpers/pymupdf-loader-BBuVEKZ0.js">
+    <link rel="modulepreload" crossorigin href="/helpers/pdf-decrypt-B6YmJCyW.js">
+    <link rel="modulepreload" crossorigin href="/helpers/password-prompt-CBYFKEjq.js">
+    <link rel="stylesheet" crossorigin href="/helpers/style-DIzGRkdF.css">
+ <style>
+     .editor{
+         padding:10px;
+         background:#101828;
+         border-radius:25px;
+         border:2px solid #fff;
+         max-width:96%;
+         width:100%;
+         margin:0 auto;
+     }
+     .py-12{
+         padding:10px !important;
+         border-radius:25px !important;
+         background:#101828 !important;
+     }
+  .mt-4, .bg-gray-700{
+      padding:0 10px !important;
+
+
+      background:#1E2939 !important;
+  }
+  .btn-gradient, button, .btn{
+      margin:10px auto !important;
+  }
+ </style>
+ 
+ <div class="editor">
+   
+    <div
+      id="uploader"
+      class="min-h-screen flex flex-col items-center justify-start py-12 p-4 bg-gray-900"
+    >
+      <div
+        id="tool-uploader"
+        class="bg-gray-800 rounded-xl shadow-xl px-4 py-8 md:p-8 max-w-2xl w-full text-blue-400 border border-gray-700"
+      >
+       
+      
+
+        <div
+          id="drop-zone"
+          class="relative flex flex-col items-center justify-center w-full h-48 md:h-64 border-2 border-dashed border-gray-600 rounded-xl cursor-pointer bg-gray-900 hover:bg-gray-700 transition-colors duration-300"
+        >
+          <div class="flex flex-col items-center justify-center pt-5 pb-6">
+            <i
+              data-lucide="upload-cloud"
+              class="w-10 h-10 mb-3 text-gray-400"
+            ></i>
+            <p class="mb-2 text-sm text-gray-400">
+              <span class="font-semibold" data-i18n="upload.clickToSelect"
+                >Click to select a file</span
+              >
+              <span data-i18n="upload.orDragAndDrop">or drag and drop</span>
+            </p>
+            <p class="text-xs text-gray-500" data-i18n="upload.hints.pdfFile">
+              PDF file
+            </p>
+            <p class="text-xs text-gray-500" data-i18n="upload.filesNeverLeave">
+              Your files never leave your device.
+            </p>
+          </div>
+          <input
+            id="file-input"
+            type="file"
+            class="absolute top-0 left-0 w-full h-full opacity-0 cursor-pointer"
+            accept="application/pdf"
+            multiple
+          />
+        </div>
+
+        <div id="file-display-area" class="mt-4 space-y-12"></div>
+
+        <div id="embed-pdf-wrapper" class="hidden mt-6">
+          <div
+            id="embed-pdf-container"
+            class="w-full h-[75vh] border border-gray-600 rounded-lg"
+          ></div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      id="loader-modal"
+      class="hidden fixed inset-0 bg-black bg-opacity-75 flex items-center justify-center z-50"
+    >
+      <div
+        class="bg-gray-800 p-8 rounded-lg flex flex-col items-center gap-4 border border-gray-700 shadow-xl"
+      >
+        <div class="solid-spinner"></div>
+        <p id="loader-text" class="text-white text-lg font-medium">
+          Processing...
+        </p>
+      </div>
+    </div>
+
+    <div
+      id="alert-modal"
+      class="fixed inset-0 bg-gray-900 bg-opacity-90 flex items-center justify-center z-50 hidden"
+    >
+      <div
+        class="bg-gray-800 rounded-lg shadow-xl p-6 max-w-sm w-full border border-gray-700"
+      >
+        <h3
+          id="alert-title"
+          class="text-xl font-bold text-white mb-2"
+          data-i18n="alert.title"
+        >
+          Alert
+        </h3>
+        <p id="alert-message" class="text-gray-300 mb-6"></p>
+        <button
+          id="alert-ok"
+          class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2 px-4 rounded-lg transition-colors duration-200"
+        >
+          OK
+        </button>
+      </div>
+    </div>
+
+  
+ </div>
+
+
+
+
